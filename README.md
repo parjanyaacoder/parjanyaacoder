@@ -108,24 +108,6 @@ I build full-stack web platforms, high-concurrency Java & Go backends, and trans
 
 ---
 
-## 📈 Contribution Activity
-
-<!-- 3D Contribution Calendar - Self-generated via GitHub Actions -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/parjanyaacoder/parjanyaacoder/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Calendar"/>
-</p>
-
-<!-- Snake Animation -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parjanyaacoder/parjanyaacoder/main/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/parjanyaacoder/parjanyaacoder/main/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/parjanyaacoder/parjanyaacoder/main/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
----
-
 ## 🤝 Connect With Me
 
 <p align="left">
