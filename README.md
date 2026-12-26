@@ -2,14 +2,13 @@
 
 <p align="center">
   <a href="https://github.com/parjanyaacoder/claudetones">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=640&lines=Software+Engineer+%40+Netradyne;M.Tech+CSE%2C+IIT+Kanpur+('26);Building+Full-Stack%2C+Go+Systems+%26+AI+Retrieval;Creator+of+claudetones+%26+another-meet" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=640&lines=Software+Engineer+%C2%B7+Bangalore%2C+India;Building+Full-Stack%2C+Go+Systems+%26+AI+Retrieval;Creator+of+claudetones+%26+another-meet;Open+Source+Contributor+%26+AI+Researcher" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- Badges -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Software_Engineer-Netradyne-6C63FF?style=for-the-badge&logo=java&logoColor=white" alt="Netradyne"/>
-  <img src="https://img.shields.io/badge/M.Tech_CSE-IIT_Kanpur-0A66C2?style=for-the-badge" alt="IIT Kanpur"/>
+  <img src="https://img.shields.io/badge/Software_Engineer-Full--Stack_%26_Systems-6C63FF?style=for-the-badge" alt="Software Engineer"/>
   <img src="https://img.shields.io/github/stars/parjanyaacoder/claudetones?style=for-the-badge&logo=github&label=claudetones%20Stars&color=D97757" alt="claudetones Stars"/>
   <img src="https://komarev.com/ghpvc/?username=parjanyaacoder&color=6C63FF&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
 </p>
@@ -20,12 +19,12 @@
 
 **Software Engineer & Systems / AI Builder · Bangalore, India**
 
-I build full-stack web platforms, high-concurrency Java & Go backends, and transparent retrieval AI systems, with 2.5+ years of industry experience across **Netradyne** and **Housing.com**.
+I build full-stack web platforms, high-concurrency Java & Go backends, and transparent retrieval AI systems.
 
-- 🔹 **Software Engineer @ Netradyne** — Architecting Angular & Spring Boot workflows and self-healing PostgreSQL/DynamoDB pipelines
 - 🔹 **Ex-SDE-1 @ Housing.com** — Led modular React Native architecture across 7+ revenue modules (`100%` of credit revenue, `+5%` app revenue)
-- 🔹 **M.Tech CSE, IIT Kanpur ('26)** — Legal AI & Hybrid RAG researcher at **Anviksha Labs (BharatGen)**
+- 🔹 **AI Researcher @ Anviksha Labs (BharatGen)** — Legal AI & Hybrid RAG over 16M+ Indian legal documents (`arXiv:2604.09069`)
 - 🔹 **Open Source Contributor** — Merged [PR #256](https://github.com/kunchenguid/gnhf/pull/256) in `kunchenguid/gnhf` (4.3k+ ★)
+- 🔹 **Systems & Developer Tools** — Creator of `claudetones`, `another-meet`, and `MyRedis`
 
 ---
 
