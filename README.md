@@ -21,7 +21,6 @@
 
 I build full-stack web platforms, high-concurrency Java & Go backends, and transparent retrieval AI systems.
 
-- 🔹 **Ex-SDE-1 @ Housing.com** — Led modular React Native architecture across 7+ revenue modules (`100%` of credit revenue, `+5%` app revenue)
 - 🔹 **AI Researcher @ Anviksha Labs (BharatGen)** — Legal AI & Hybrid RAG over 16M+ Indian legal documents (`arXiv:2604.09069`)
 - 🔹 **Open Source Contributor** — Merged [PR #256](https://github.com/kunchenguid/gnhf/pull/256) in `kunchenguid/gnhf` (4.3k+ ★)
 - 🔹 **Systems & Developer Tools** — Creator of `claudetones`, `another-meet`, and `MyRedis`
